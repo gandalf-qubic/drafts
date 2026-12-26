@@ -1,12 +1,12 @@
 # Community Management CCF Proposal for December 2026 & January 2027
 
-Send 53 billion QUBIC to wallet GRPVSOZLDBHDQDXRAXIAUCMQMBBCOMIFFMWUMZJGEDNYQNYSUUFHLNDCHODI to cover the remaining December 2026 salaries and to support Community Management during January 2027. The Qubic amount was calculated using a valuation of 250 USDT per billion.æ
+Send 54 billion QUBIC to wallet GRPVSOZLDBHDQDXRAXIAUCMQMBBCOMIFFMWUMZJGEDNYQNYSUUFHLNDCHODI to cover the remaining December 2026 salaries and to support Community Management during January 2027. The Qubic amount was calculated using a valuation of 250 USDT per billion.æ
 
 ### 🗳️ Available Options:
 
 > **Option 0**: ❌ No, I don't want
 
-> **Option 1**: ✅ Yes, approve the budget of 53 bln QUBIC.
+> **Option 1**: ✅ Yes, approve the budget of 54 bln QUBIC.
 
 ## 简体中文版
 
@@ -15,13 +15,13 @@ Send 53 billion QUBIC to wallet GRPVSOZLDBHDQDXRAXIAUCMQMBBCOMIFFMWUMZJGEDNYQNYS
 
 # 社区管理 CCF 提案（2026年12月与2027年1月）
 
-向钱包 GRPVSOZLDBHDQDXRAXIAUCMQMBBCOMIFFMWUMZJGEDNYQNYSUUFHLNDCHODI 发送 530 亿 QUBIC，用于支付2026年12月的剩余薪资，并支持2027年1月期间的社区管理工作。该 Qubic 金额是按每十亿 250 USDT 的估值计算得出的。
+向钱包 GRPVSOZLDBHDQDXRAXIAUCMQMBBCOMIFFMWUMZJGEDNYQNYSUUFHLNDCHODI 发送 540 亿 QUBIC，用于支付2026年12月的剩余薪资，并支持2027年1月期间的社区管理工作。该 Qubic 金额是按每十亿 250 USDT 的估值计算得出的。
 
 ### 🗳️ 可选项：
 
 > **选项 0**：❌ 不，我不想要
 
-> **选项 1**：✅ 是的，批准 530 亿 QUBIC 的预算。
+> **选项 1**：✅ 是的，批准 540 亿 QUBIC 的预算。
 
 ## 本提案的范围是什么？
 
@@ -85,9 +85,9 @@ Jg 已辞去社区负责人一职，并加入志愿者行列。我们衷心感�
 |月份|薪资|价值（$QUBIC）|
 |------------|------------|------------|
 |**2026年12月**|$6,000**|240亿 $QUBIC|
-|**2027年1月**|$7,250*|290亿 $QUBIC|
+|**2027年1月**|$7,500*|300亿 $QUBIC|
 
-**申请总额：$13,250 = 530 亿 $QUBIC**（按每十亿 250 USDT 的估值计算）。
+**申请总额：$13,500 = 540 亿 $QUBIC**（按每十亿 250 USDT 的估值计算）。
 
 *包含临时团队协调员（Interim Team Coordinator）职位每月 $750 的津贴，该职位负责在新任社区负责人（CL）选出之前的团队总体协调工作。
 
@@ -97,9 +97,9 @@ Jg 已辞去社区负责人一职，并加入志愿者行列。我们衷心感�
 > 我们采用基于价格档位的**动态薪酬模型**。一个可能会调整的三级薪酬体系，根据 Qubic 的价格调整薪酬。如果价格跌破设定的阈值，薪资将相应下调。如果价格再次上涨，薪资将恢复到更高水平。该模型使薪酬与市场表现保持一致。它有助于在下行期管理预算，并在增长期给予奖励。该模型已在实践中得到应用，使社区团队无需进行紧急预算修订即可保持运作。
 
 > [!IMPORTANT]
-> **团队成本已降低 55%，同时保持相同的运营范围。**
+> **团队成本已降低 53%，同时保持相同的运营范围。**
 >
-> 每月薪资支出已从 **$16,000** 降至 **$11,000**；在当前 PA 条件下，这大约相当于降低了 **30%**。自三月起，部分版主从全职转为兼职，每月薪资支出为 $9,350。作为团队结构调整的一部分，薪资后来又进行了临时性的整体下调，使每月薪资支出降至 $8,250。本提案将1月的每月总支出降至 $7,250，其中包括临时团队协调员职位 $750 的津贴。此外，为了 Qubic 的整体可持续发展，部分团队成员在薪酬不变的情况下承担了更多职责。
+> 每月薪资支出已从 **$16,000** 降至 **$11,000**；在当前 PA 条件下，这大约相当于降低了 **30%**。自三月起，部分版主从全职转为兼职，每月薪资支出为 $9,350。作为团队结构调整的一部分，薪资后来又进行了临时性的整体下调，使每月薪资支出降至 $8,250。本提案将1月的每月总支出降至 $7,500，其中包括临时团队协调员职位 $750 的津贴。此外，为了 Qubic 的整体可持续发展，部分团队成员在薪酬不变的情况下承担了更多职责。
 
 > [!IMPORTANT]
 > <br/>一年多以来，我们一直定期为社区举办每周趣味活动。该服务器约有60,000名成员，其中约0.03-0.17%的成员积极参与。活动包括每周游戏之夜、问答之夜，以及围绕项目重大事件不定期举办的活动。活动及其分配的预算已停止。
@@ -220,9 +220,9 @@ We have taken note of recent community feedback regarding the size of the team a
 |MONTH|SALARIES|VALUE IN $QUBIC|
 |------------|------------|------------|
 |**December 2026**|$6,000**|24 Billion $QUBIC|
-|**January 2027**|$7,250*|29 Billion $QUBIC|
+|**January 2027**|$7,500*|30 Billion $QUBIC|
 
-**Total requested: $13,250 = 53 Billion $QUBIC** (calculated at a valuation of 250 USDT per billion).
+**Total requested: $13,500 = 54 Billion $QUBIC** (calculated at a valuation of 250 USDT per billion).
 
 *Includes a $750 monthly allowance for the Interim Team Coordinator role, which covers the general coordination of the team until a new Community Lead (CL) is elected.
 
@@ -232,9 +232,9 @@ We have taken note of recent community feedback regarding the size of the team a
 > We apply a **dynamic salary model** based on price tiers. A 3-level salary system, subject to modifications, adjusts compensation based on Qubic price. If the price drops below set thresholds, salaries are reduced accordingly. If the price rises again, salaries are restored to higher levels. This model aligns compensation with market performance. It helps manage budget during downturns and rewards during growth. This model has already been applied in practice and allows the Community Team to remain operational without requiring emergency budget revisions.
 
 > [!IMPORTANT]
-> **Team costs have decreased by 55% while maintaining the same operational scope.**
+> **Team costs have decreased by 53% while maintaining the same operational scope.**
 >
-> Monthly salary expenses were reduced from **$16,000** to **$11,000**; this represented approximately a **30% reduction** under current PA conditions. As of March, some moderators transitioned from full-time to part-time and the monthly salary expense stood at $9,350. As part of the team restructuring, salaries were later temporarily reduced across the board, bringing the monthly salary expense to $8,250. This proposal reduces the total monthly expense to $7,250 for January, including a $750 allowance for the Interim Team Coordinator role. In addition, several team members are taking on additional responsibilities for the same compensation, in the interest of Qubic's overall sustainability.
+> Monthly salary expenses were reduced from **$16,000** to **$11,000**; this represented approximately a **30% reduction** under current PA conditions. As of March, some moderators transitioned from full-time to part-time and the monthly salary expense stood at $9,350. As part of the team restructuring, salaries were later temporarily reduced across the board, bringing the monthly salary expense to $8,250. This proposal reduces the total monthly expense to $7,500 for January, including a $750 allowance for the Interim Team Coordinator role. In addition, several team members are taking on additional responsibilities for the same compensation, in the interest of Qubic's overall sustainability.
 
 > [!IMPORTANT]
 > <br/>For over a year, we've been regularly hosting weekly fun events for the community. The server has approximately 60,000 members, with about 0.03-0.17% of the total server size actively participating. Events included weekly game nights, quiz nights, and occasional events based on larger events around the project. Events and the allocated budget have been discontinued.
