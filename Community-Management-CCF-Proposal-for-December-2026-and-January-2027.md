@@ -64,7 +64,7 @@ Send 54 billion QUBIC to wallet GRPVSOZLDBHDQDXRAXIAUCMQMBBCOMIFFMWUMZJGEDNYQNYS
 
 社区仲裁团（Community Quorum）的重要性持续巩固。在社区负责人空缺期间，它仍将是社区团队决策的有效治理工具。
 
-Jg 已辞去社区负责人一职，并加入志愿者行列。我们衷心感谢他的领导，以及他在担任社区负责人期间为团队带来的投入。在新任社区负责人（CL）选出之前，团队的基本协调工作将由临时团队协调员（Interim Team Coordinator）与 Mr. Rose 合作开展。社区管理钱包将由 Mr. Rose 掌管，薪资也将由其发放。
+Jg 已辞去社区负责人一职，并加入志愿者行列。我们衷心感谢他的领导，以及他在担任社区负责人期间为团队带来的投入。在新任社区负责人（CL）选出之前，团队的基本协调工作将由 Gandalf 以临时团队协调员（Interim Team Coordinator）身份与 Mr. Rose 合作开展。社区管理钱包将由 Mr. Rose 掌管，薪资也将由其发放。
 
 团队结构如下：
 
@@ -74,7 +74,7 @@ Jg 已辞去社区负责人一职，并加入志愿者行列。我们衷心感�
 |Yigit|兼职 Discord 版主|支持版主管理与社区协助工作|
 |Misfitcompany|试用版主（兼职）|在试用期内提供版主支持|
 |Rayyan|对外沟通协调员|负责监督社区活动，并管理团队的对外沟通|
-|Gandalf|技术协调员|负责内容策略与技术文档，并担任社区负责人的主要技术顾问，同时在其余时间支持版主管理与社区协助工作|
+|Gandalf|技术协调员、临时团队协调员|负责内容策略与技术文档，并担任社区负责人的主要技术顾问，同时在其余时间支持版主管理与社区协助工作|
 |Jesus|Telegram 首席版主|领导 Telegram 上的版主管理工作|
 |Xarkur、Jortx 与 Drac|区域版主|各自支持一个专属的区域社群|
 
@@ -111,7 +111,7 @@ Jg 已辞去社区负责人一职，并加入志愿者行列。我们衷心感�
 <details>
 <summary>谁领导社区团队？</summary>
 
-<br/>Jg 已辞去社区负责人一职，并加入志愿者行列。在新任 CL 选出之前，团队的基本协调工作由临时团队协调员与 Mr. Rose 合作开展，社区仲裁团仍是团队决策的治理工具。<br/><br/>
+<br/>Jg 已辞去社区负责人一职，并加入志愿者行列。在新任 CL 选出之前，团队的基本协调工作由 Gandalf 以临时团队协调员身份与 Mr. Rose 合作开展，社区仲裁团仍是团队决策的治理工具。<br/><br/>
 
 </details>
 
@@ -199,7 +199,7 @@ The Community Management Team moderates the Qubic Discord server and Telegram ch
 
 The Community Quorum continues to consolidate its importance. During the absence of a Community Lead, it will remain the effective governance instrument for the Community Team's decisions.
 
-Jg has resigned as Community Lead and joined the volunteer group. We sincerely thank him for his leadership and for the commitment he brought to the team during his time as Community Lead. Until a new Community Lead (CL) is elected, the basic coordination of the team will be carried out by the Interim Team Coordinator in cooperation with Mr. Rose. The Community Management wallet will be under the control of Mr. Rose, who will also pay the salaries.
+Jg has resigned as Community Lead and joined the volunteer group. We sincerely thank him for his leadership and for the commitment he brought to the team during his time as Community Lead. Until a new Community Lead (CL) is elected, the basic coordination of the team will be carried out by Gandalf, as Interim Team Coordinator, in cooperation with Mr. Rose. The Community Management wallet will be under the control of Mr. Rose, who will also pay the salaries.
 
 The team is structured as follows:
 
@@ -209,7 +209,7 @@ The team is structured as follows:
 |Yigit|Part-time Discord Moderator|Supports moderation and community assistance|
 |Misfitcompany|Trial Moderator (part-time)|Provides moderation support during the trial period|
 |Rayyan|External Communications Coordinator|Oversees community activities and manages the team's external communication|
-|Gandalf|Technical Coordinator|Owns content strategy and technical documentation, and serves as a key technical advisor to the Community Lead, while supporting moderation and community assistance in his remaining time|
+|Gandalf|Technical Coordinator & Interim Team Coordinator|Owns content strategy and technical documentation, and serves as a key technical advisor to the Community Lead, while supporting moderation and community assistance in his remaining time|
 |Jesus|Telegram Lead Moderator|Leads moderation on Telegram|
 |Xarkur, Jortx & Drac|Regional Moderators|Each supports a dedicated regional community|
 
@@ -246,7 +246,7 @@ We have taken note of recent community feedback regarding the size of the team a
 <details>
 <summary>Who leads the Community Team?</summary>
 
-<br/>Jg has resigned as Community Lead and joined the volunteer group. Until a new CL is elected, the basic coordination of the team is carried out by the Interim Team Coordinator in cooperation with Mr. Rose, and the Community Quorum remains the governance instrument for the team's decisions.<br/><br/>
+<br/>Jg has resigned as Community Lead and joined the volunteer group. Until a new CL is elected, the basic coordination of the team is carried out by Gandalf, as Interim Team Coordinator, in cooperation with Mr. Rose, and the Community Quorum remains the governance instrument for the team's decisions.<br/><br/>
 
 </details>
 
